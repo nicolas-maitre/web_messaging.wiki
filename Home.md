@@ -1,2 +1,4 @@
 # Messaging Web App Wiki Index
-[Documents](Documents)
+## [Documents](Documents)
+## [Design](Design)
+## [Database](Database)
